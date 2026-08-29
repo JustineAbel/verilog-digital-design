@@ -6,7 +6,9 @@ This repository documents my self-directed study in digital logic design and RTL
 
 ## Background
 
-I hold a Bachelor's degree in Electrical and Electronic Engineering from Mbarara University of Science and Technology and currently work as an electrical engineer at Transmax (U) Ltd, where I diagnose, maintain, and commission high-voltage transformers. This portfolio reflects my transition toward digital design and semiconductor engineering.
+I hold a Bachelor's degree in Electrical and Electronic Engineering from Mbarara University of Science and Technology and currently work as an electrical engineer at Transmax (U) Ltd, where I diagnose, maintain, and commission high-voltage transformers. This portfolio documents my preparation for graduate study in Electrical and Computer Engineering, with a focus on VLSI/IC design.
+
+
 
 ## Projects
 
